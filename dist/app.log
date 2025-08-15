@@ -1,0 +1,212 @@
+2025-08-16 00:22:43,668 - INFO - 加载弹幕文件: D:/WindowsStore/FPGA/MCP/PotPlayer Bullet comment tool/高速下载-17550047036452025.S01E29.2160p.60fps.WEB-DL.H265.AAC.xml
+2025-08-16 00:22:43,686 - INFO - 弹幕加载并播放成功。
+2025-08-16 00:22:43,710 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:47,111 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:47,943 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:48,887 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:49,046 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:49,385 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:49,532 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:49,688 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:49,847 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:50,154 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:50,295 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:50,460 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:50,794 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:50,968 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:51,287 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:51,447 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:51,591 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:51,783 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:51,927 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:52,104 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:52,413 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:52,551 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:52,700 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:55,419 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:55,579 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:55,738 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:56,054 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:56,215 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:56,358 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:56,510 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:56,664 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:59,374 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:59,544 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:22:59,853 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+
+2025-08-16 00:23:00,007 - ERROR - 未捕获的异常:
+Traceback (most recent call last):
+  File "gui\danmaku_widget.py", line 64, in update_danmakus
+  File "gui\danmaku_widget.py", line 77, in assign_track
+AttributeError: 'DanmakuItem' object has no attribute 'size'
+

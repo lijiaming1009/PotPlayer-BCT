@@ -1,0 +1,5 @@
+requests
+PyQt5
+pywin32
+PyOpenGL
+PyOpenGL_accelerate
